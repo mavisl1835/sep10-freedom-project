@@ -48,5 +48,7 @@ What technology and apps/websites do nurses and doctors use? Here's a general li
   * [Example of an infusion pump](https://wtcs.pressbooks.pub/app/uploads/sites/29/2020/11/DSC_0738-e1443533768679-scaled-1-678x1024.jpg)
   
 ## Part B: possible future technology
-* Idea
-  * Detail
+* 3D Bioprinting
+  * Currently, doctors can print organs and small structure like ears.
+  * What if they could print a whole limb, bone and all?
+  * This could help amputees or people born without a limb, though attaching the limbs may be complicated.
