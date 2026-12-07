@@ -52,3 +52,18 @@ What technology and apps/websites do nurses and doctors use? Here's a general li
   * Currently, doctors can print organs and small structure like ears.
   * What if they could print a whole limb, bone and all?
   * This could help amputees or people born without a limb, though attaching the limbs may be complicated.
+
+* Cancer Treatment
+  * Small robots are injected into your bloodstream
+  * They are given a biomarker to track down a certain type of cancer
+  * Once they locate the cancer, they will deliver medication or small doses of radiation to treat it.
+  * It will hopefully be minimally invasive.
+
+* Code Blue automatic system
+  * A system is hooked up to the patient's monitor
+  * It watches over heartrate and oxygen sauturation
+  * When it detects a potential code Blue [or one that's beginning to happen] it sends out an alert
+  * The system might need to start CPR and resucitaion before the nurses arrive
+  * Nurses wear a little smart bracelet on them, if they're unavailable, they can shut the bracelet off.
+  * This way, a higher chance of surviving is given.
+  * If a patient doesn't wish to be resucitated, the system will be shut off for their room. In shared rooms, it will just be turned off for them, not the other patients.
